@@ -2,7 +2,7 @@ const http = require("http");
 
 const datos = {
   nombre: "Josue Daniel Herrera Cottom",
-  cancionFavorita: "Could You Be Loved - Bob Marley & The Wailers",
+  albumFavorito: "AM - Arctic Monkeys",
 };
 
 const server = http.createServer((req, res) => {
